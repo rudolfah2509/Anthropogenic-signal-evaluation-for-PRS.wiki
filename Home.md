@@ -8,3 +8,4 @@ The simulations assume a direct path beam and a reflected path beam that travels
 The autocorrelation plots show the expected delay time between when the direct path and reflected path hits the receiver. This delay time should correspond to the second largest peak in the autocorrelation of these two signals. 
 The first peak at zero seconds represent the direct path signal, other peaks are sidelobes of both the direct path and reflected path signal. 
 
+![Skjermbilde 2024-10-29 kl  13 42 47](https://github.com/user-attachments/assets/e001614b-8b87-49d4-b710-d4ff53538035)
